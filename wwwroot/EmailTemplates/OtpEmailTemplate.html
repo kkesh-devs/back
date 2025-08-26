@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ROP OTP Email</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f4f4;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f4f4f4" style="padding: 40px 0;">
+    <tr>
+        <td align="center">
+            <!-- Card wrapper -->
+            <table width="600" cellpadding="0" cellspacing="0" border="0"
+                   style="
+                           background-color: #ffffff;
+                           font-family: Arial, sans-serif;
+                           border-collapse: collapse;
+                           border: 1px solid #ddd;
+                           border-radius: 16px;
+                           box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+                           overflow: hidden;
+                       ">
+
+                <!-- Header / Logo -->
+                <tr>
+                    <td align="center" style="background-color: #f2f2f2; padding: 30px; border-top-left-radius: 16px; border-top-right-radius: 16px;">
+                        <img src="https://i.ibb.co/yns97gqF/logo.png"
+                             alt="KKESH Logo"
+                             width="170"
+                             height="75"
+                             style="display: block;" />
+                    </td>
+                </tr>
+
+
+                <!-- Body Content -->
+                <tr>
+                    <td align="center" style="padding: 30px;">
+                        <h2 style="color: #333333; font-size: 24px; margin: 0;">Welcome</h2>
+                        <p style="font-size: 16px; color: #555555; margin: 20px 0 10px;">
+                            Your one-time password (OTP) for ROP platform login is:
+                        </p>
+                        <p style="font-size: 24px; font-weight: bold; color: #0091B3; margin: 10px 0;">
+                            {{OTP}}
+                        </p>
+                        <p style="font-size: 14px; color: #999999; margin: 30px 0 0;">
+                            This code is valid for 5 minutes. If you did not request this, please ignore this email.
+                        </p>
+                    </td>
+                </tr>
+
+                <!-- Footer -->
+                <tr>
+                    <td align="center" style="background-color: #f2f2f2; padding: 20px; font-size: 12px; color: #888888; border-bottom-left-radius: 16px; border-bottom-right-radius: 16px;">
+                        &copy; {{Year}} King Khaled Eye Specialist Hospital. All rights reserved.
+                    </td>
+                </tr>
+
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
